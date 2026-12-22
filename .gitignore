@@ -1,0 +1,14 @@
+*.pt
+*.pth
+*.ckpt
+*.log
+*.json
+__pycache__/
+.venv/
+.env*
+.opencode/
+.claude/
+data/
+assets/
+results/
+_build/
