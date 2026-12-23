@@ -4,7 +4,7 @@ This implementation learns from benign checkpoints and flags unusual graph
 embeddings. It adapts the objectives of Jiang, Yu, Li and Yi,
 [OCGEC: One-class Graph Embedding Classification for DNN Backdoor Detection](https://arxiv.org/abs/2312.01585v2).
 See the [authors' repository](https://github.com/jhy549/OCGEC). This standalone
-rewrite follows the GBD adaptation. Redistribution rights remain under review.
+rewrite follows the GBD adaptation. The maintainer authorized publication of this standalone adaptation. The cited upstream repository did not provide an explicit license when checked; no upstream license or additional licensing grant is asserted.
 
 ## Installation and example
 
